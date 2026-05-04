@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\melumatlar\\Desktop\\Programming\\C#\\Product\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D4786AA9-1E2E-F61D-DF93-1B63E117B4CC}|Product\\mehsul.csproj|d:\\melumatlar\\desktop\\programming\\c#\\product\\product\\pradact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4786AA9-1E2E-F61D-DF93-1B63E117B4CC}|Product\\mehsul.csproj|solutionrelative:product\\pradact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4786AA9-1E2E-F61D-DF93-1B63E117B4CC}|Product\\mehsul.csproj|d:\\melumatlar\\desktop\\programming\\c#\\product\\product\\productdatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4786AA9-1E2E-F61D-DF93-1B63E117B4CC}|Product\\mehsul.csproj|solutionrelative:product\\productdatabase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4786AA9-1E2E-F61D-DF93-1B63E117B4CC}|Product\\mehsul.csproj|d:\\melumatlar\\desktop\\programming\\c#\\product\\product\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4786AA9-1E2E-F61D-DF93-1B63E117B4CC}|Product\\mehsul.csproj|solutionrelative:product\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 400,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\melumatlar\\Desktop\\Programming\\C#\\Product\\Product\\Program.cs",
+              "RelativeDocumentMoniker": "Product\\Program.cs",
+              "ToolTip": "D:\\melumatlar\\Desktop\\Programming\\C#\\Product\\Product\\Program.cs",
+              "RelativeToolTip": "Product\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T06:52:26.668Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductDatabase.cs",
+              "DocumentMoniker": "D:\\melumatlar\\Desktop\\Programming\\C#\\Product\\Product\\ProductDatabase.cs",
+              "RelativeDocumentMoniker": "Product\\ProductDatabase.cs",
+              "ToolTip": "D:\\melumatlar\\Desktop\\Programming\\C#\\Product\\Product\\ProductDatabase.cs",
+              "RelativeToolTip": "Product\\ProductDatabase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T06:47:37.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Pradact.cs",
+              "DocumentMoniker": "D:\\melumatlar\\Desktop\\Programming\\C#\\Product\\Product\\Pradact.cs",
+              "RelativeDocumentMoniker": "Product\\Pradact.cs",
+              "ToolTip": "D:\\melumatlar\\Desktop\\Programming\\C#\\Product\\Product\\Pradact.cs",
+              "RelativeToolTip": "Product\\Pradact.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T06:40:41.098Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+D:\melumatlar\Desktop\Programming\C#\Product\Product\obj\Debug\net10.0\mehsul.GeneratedMSBuildEditorConfig.editorconfig
+D:\melumatlar\Desktop\Programming\C#\Product\Product\obj\Debug\net10.0\mehsul.AssemblyInfoInputs.cache
+D:\melumatlar\Desktop\Programming\C#\Product\Product\obj\Debug\net10.0\mehsul.AssemblyInfo.cs
+D:\melumatlar\Desktop\Programming\C#\Product\Product\obj\Debug\net10.0\mehsul.csproj.CoreCompileInputs.cache
+D:\melumatlar\Desktop\Programming\C#\Product\Product\bin\Debug\net10.0\mehsul.exe
+D:\melumatlar\Desktop\Programming\C#\Product\Product\bin\Debug\net10.0\mehsul.deps.json
+D:\melumatlar\Desktop\Programming\C#\Product\Product\bin\Debug\net10.0\mehsul.runtimeconfig.json
+D:\melumatlar\Desktop\Programming\C#\Product\Product\bin\Debug\net10.0\mehsul.dll
+D:\melumatlar\Desktop\Programming\C#\Product\Product\bin\Debug\net10.0\mehsul.pdb
+D:\melumatlar\Desktop\Programming\C#\Product\Product\obj\Debug\net10.0\mehsul.dll
+D:\melumatlar\Desktop\Programming\C#\Product\Product\obj\Debug\net10.0\refint\mehsul.dll
+D:\melumatlar\Desktop\Programming\C#\Product\Product\obj\Debug\net10.0\mehsul.pdb
+D:\melumatlar\Desktop\Programming\C#\Product\Product\obj\Debug\net10.0\mehsul.genruntimeconfig.cache
+D:\melumatlar\Desktop\Programming\C#\Product\Product\obj\Debug\net10.0\ref\mehsul.dll
